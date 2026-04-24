@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBD Unnati! ✨</title>
+    <style>
+        :root {
+            --neon-pink: #ff71ce;
+            --neon-blue: #01cdfe;
+            --neon-green: #05ffa1;
+            --dark-bg: #2d1b4e;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 2px solid var(--neon-pink);
+        }
+
+        h1 { font-size: 3rem; color: var(--neon-pink); text-shadow: 2px 2px var(--neon-blue); }
+        
+        img { 
+            width: 100%; 
+            border-radius: 15px; 
+            margin: 20px 0; 
+            border: 4px solid var(--neon-green);
+        }
+
+        .vibes { font-size: 1.2rem; margin: 20px 0; color: var(--neon-blue); }
+
+        .btn {
+            background: var(--neon-green);
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .btn:hover { transform: scale(1.1); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Happy 23rd, Unnati! 🎂</h1>
+    <img src="16279.jpg" alt="Unnati">
+    
+    <div class="vibes">
+        <p>POV: It's your birthday and you're the main character. ✨</p>
+        <p>"23 and feeling like a absolute masterpiece."</p>
+    </div>
+
+    <button class="btn" onclick="celebrate()">Click for Birthday Energy 🎈</button>
+    <p id="message" style="margin-top: 20px; font-weight: bold;"></p>
+</div>
+
+<script>
+    function celebrate() {
+        const messages = [
+            "Manifesting a year of 10/10 vibes for you! 💅",
+            "You passed the vibe check, happy birthday legend! 👑",
+            "Less stress, more success. It's your era! 🚀",
+            "Not just 23, but 23 years of slaying. 🔥"
+        ];
+        document.getElementById('message').innerText = messages[Math.floor(Math.random() * messages.length)];
+    }
+</script>
+
+</body>
+</html>
